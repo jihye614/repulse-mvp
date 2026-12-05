@@ -1,0 +1,71 @@
+.rp-studio { min-height: 100vh; background: #f6f3ec; color: #233b2d; font-family: inherit; }
+.rp-studio * { box-sizing: border-box; }
+.rp-studio button, .rp-studio input { font: inherit; }
+.rp-studio button { cursor: pointer; }
+.rp-studio-wrap { width: min(100%, 540px); margin: auto; padding: 26px 18px 80px; }
+.rp-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.rp-eyebrow { color: #557360; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.rp-head h1 { margin: 12px 0 10px; font-size: clamp(28px, 7vw, 37px); line-height: 1.28; letter-spacing: -1.4px; }
+.rp-head p, .rp-muted { color: #708075; font-size: 14px; line-height: 1.65; margin: 0 0 16px; }
+.rp-progress { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 14px; gap: 6px; }
+.rp-progress button { font-size: 12px; border: 0; border-bottom: 2px solid #d4ddd3; background: none; padding: 12px 2px; color: #7f8c81; }
+.rp-progress button.active { color: #285239; border-color: #285239; font-weight: 750; }
+.rp-progress button:disabled { cursor: default; }
+.rp-panel { background: #fffefa; border: 1px solid #e4e8df; border-radius: 18px; padding: 21px 18px; }
+.rp-panel h2 { font-size: 20px; letter-spacing: -.7px; margin: 0 0 8px; }
+.rp-panel h3 { font-size: 16px; margin: 24px 0 10px; }
+.rp-upload, .rp-main-btn, .rp-download { display: block; width: 100%; border: 0; border-radius: 13px; background: #294b3a; color: white; font-weight: 700; padding: 15px 12px; }
+.rp-upload { background: #e6ece3; color: #294b3a; border: 1px solid #d4e1d5; }
+.rp-hidden { display: none; }
+.rp-photo { position: relative; width: 100%; min-height: 220px; aspect-ratio: 5 / 4; background: #edf0e8; overflow: hidden; border-radius: 12px; margin-top: 12px; touch-action: none; user-select: none; cursor: crosshair; }
+.rp-photo img { width: 100%; height: 100%; object-fit: fill; position: absolute; inset: 0; pointer-events: none; }
+.rp-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #92a096; font-size: 18px; letter-spacing: 1px; }
+.rp-placeholder small { font-size: 12px; letter-spacing: 0; margin-top: 9px; }
+.rp-selection { position: absolute; border: 2px dashed #f8fff0; background: #467f51a6; box-shadow: 0 0 0 1px #335c3c; pointer-events: none; }
+.rp-selection span { color: white; background: #294b3a; font-size: 10px; padding: 4px; white-space: nowrap; position: absolute; top: 4px; left: 4px; }
+.rp-note { font-size: 12px; color: #6a7c6f; line-height: 1.6; background: #f4f7f1; padding: 11px 12px; border-radius: 10px; margin-top: 13px; }
+.rp-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.rp-two label { display: block; font-size: 13px; font-weight: 700; }
+.rp-two input { display: block; width: 100%; padding: 12px; margin-top: 7px; border: 1px solid #d4ddd3; border-radius: 10px; color: #233b2d; background: white; }
+.rp-choice-row { display: flex; gap: 9px; margin-top: 14px; }
+.rp-choice-row button { flex: 1; border: 1px solid #dae3d8; background: white; padding: 12px; border-radius: 11px; color: #4a6652; }
+.rp-choice-row button.selected, .rp-product.selected { border-color: #294b3a; background: #eaf2e8; }
+.rp-stat { display: flex; align-items: center; justify-content: space-between; gap: 9px; color: #6c7d71; background: #f6f6f1; border-radius: 11px; padding: 13px 11px; font-size: 12px; margin-top: 13px; }
+.rp-stat strong { color: #294b3a; font-size: 15px; }
+.rp-product-list { display: grid; gap: 11px; }
+.rp-product { border: 1px solid #dfe7dd; background: white; width: 100%; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 15px 13px; border-radius: 14px; color: #263e2e; }
+.rp-product span:first-child { display: flex; flex-direction: column; gap: 5px; }
+.rp-product small { color: #718176; font-size: 12px; }
+.rp-count { white-space: nowrap; color: #37694c; font-size: 12px; font-weight: 700; }
+.rp-actions { display: flex; gap: 8px; margin-top: 15px; }
+.rp-actions .rp-main-btn { flex: 1; }
+.rp-light-btn { background: white; border: 1px solid #d7e0d5; border-radius: 11px; color: #294b3a; font-size: 13px; font-weight: 700; padding: 12px 14px; }
+.rp-error { color: #a93e36; font-size: 13px; }
+.rp-final .rp-eyebrow { margin-bottom: 9px; }
+.rp-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 20px 0; }
+.rp-summary div { background: #eef4eb; padding: 14px 7px; border-radius: 10px; display: flex; flex-direction: column; text-align: center; gap: 6px; }
+.rp-summary small { color: #69816e; font-size: 11px; }
+.rp-summary strong { color: #294b3a; font-size: 19px; }
+.rp-diagram { background: #f0f3ea; padding: 15px; border-radius: 14px; }
+.rp-diagram-top { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 12px; font-size: 12px; }
+.rp-diagram-top small { color: #68796a; }
+.rp-diagram svg { display: block; width: 100%; max-height: 270px; }
+.rp-diagram > small { display: block; margin-top: 9px; color: #68806d; }
+.rp-pattern-info { font-size: 14px; line-height: 1.65; }
+.rp-pattern-info p { margin: 6px 0; }
+.rp-pattern-preview { width: 100%; background: #eef2ec; padding: 12px; border-radius: 13px; text-align: center; }
+.rp-pattern-preview svg { height: 160px; max-width: 100%; display: block; margin: auto; }
+.rp-pattern-preview small { color: #647966; }
+.rp-pattern-info ol { padding-left: 23px; }
+.rp-pattern-info li { margin-bottom: 9px; }
+.rp-download { margin-top: 20px; }
+@media (max-width: 370px) { .rp-panel { padding: 17px 12px; } .rp-summary strong { font-size: 16px; } .rp-product { padding: 11px 9px; } }
+
+.rp-hat-illustration { background:#edf3eb; border:1px solid #d8e4d6; border-radius:16px; padding:15px 9px; margin:16px 0; }
+.rp-hat-illustration svg { display:block; width:100%; max-height:300px; }
+
+.rp-wallet-illustration { background:#edf3eb; border:1px solid #d8e4d6; border-radius:16px; padding:15px 9px; margin:16px 0; }
+.rp-wallet-illustration svg { display:block; width:100%; max-height:310px; }
+.rp-wallet-title { font-size:13px; font-weight:750; margin-bottom:8px; color:#294b3a; }
+.rp-wallet-downloads { display:grid; gap:10px; margin-top:18px; }
+.rp-wallet-downloads .rp-download { margin-top:0; }
